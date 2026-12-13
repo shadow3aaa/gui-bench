@@ -357,6 +357,17 @@ pub const ALL: &[Framework] = &[
         popup_menus: false,
     },
     Framework {
+        name: "tessera",
+        app: "tessera",
+        package: "tessera-ui",
+        build: "",
+        marks: false,
+        default: true,
+        full: true,
+        flags: NO_FLAGS,
+        popup_menus: false,
+    },
+    Framework {
         name: "tauri",
         app: "tauri",
         package: "tauri",

@@ -94,6 +94,7 @@ Flagged parts carry their name in `run.json`.
 | slint | menu | – | A `PopupWindow` of items. A click outside closes it and is not passed on, so a second click on Export only closes the menu. |
 | slint | line height | – | Text has only a factor of the natural line height: message lines take the font's height, not 20 px. |
 | slint | list data | – | The list scenario is a `ListView` over an app `Model` that computes each row on demand, as Slint documents for large data; the app uses a `VecModel`. |
+| tessera | – | – | None. |
 | zgui | – | – | None. |
 
 ## Known defects that the apps do not work around

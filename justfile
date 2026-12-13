@@ -2,7 +2,7 @@
 default: build run plots
 
 # The framework apps under `apps/`.
-apps := "zgui gpui-kit gpui-kit-fast freya vizia floem iced egui dioxus lorelei tauri"
+apps := "zgui gpui-kit gpui-kit-fast freya vizia floem iced egui dioxus lorelei tessera tauri"
 
 # Apps that run only by name. Flutter and Qt need their own SDKs, MyGo needs Go: `just build-extra`.
 extra_apps := "rune slint mygo flutter qt"
